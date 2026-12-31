@@ -27,6 +27,4 @@ Update the 'src/main/java/siit/config/DataBaseManager' file with your database c
 ## Access the Application
 - run the app
 - open your browser and go to 'http://localhost:8080/homepage'
-- use the following credentials to log in as an admin:
-           username: adri1990
-           password: geamana1  
+
