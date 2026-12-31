@@ -24,7 +24,11 @@ This is a basic e-commerce application built using Java. The project simulates t
 
 Update the 'src/main/java/siit/config/DataBaseManager' file with your database credentials
 
-## Access the Application
-- run the app
-- open your browser and go to 'http://localhost:8080/homepage'
+## Run the Application
+1. Open the project in your preferred Java IDE.
+2. Locate the main Application class:
+   src/main/java/siit/Application.java
+3. Open Application.java and click **Run** to start the Spring Boot application.
+4. Once the application has started, open your browser and navigate to:
+  http://localhost:8080/homepage
 
