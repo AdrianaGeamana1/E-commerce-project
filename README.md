@@ -6,6 +6,19 @@ This project is a full-stack e-commerce web application developed using Java 17 
 The application follows a layered architecture (dao, model, service, web etc) and uses Java Servlets ( doGet(), doPost(), doDelete()), Servlet Filters, JDBC, and PostgreSQL to handle HTTP requests, manage user sessions, enforce access control, and interact with the database.
 It also includes an administrative panel that provides functionality for managing products, viewing customer information, and monitoring orders.
 
+## Implementation Details
+I used the `doPost()` method for login and registration because it sends the data in the request body rather than exposing it in the URL query string.
+
+I used AJAX to allow specific parts of a web page to be updated dynamically without having to reload the entire page.
+
+Servlet Filters are used for both session management and role-based access control, distinguishing between administrators and regular users. Filters are a powerful and easy-to-use feature that can be implemented independently of the application's main business logic, without adding unnecessary complexity to it.
+
+There is only one administrator account in my database, which was inserted directly using an SQL script. Any user who registers through the sign-up page is automatically saved in the database with the default `USER` role.
+
+I implemented input validation at both the front-end level, using JavaScript, and the server-side level, within the business logic layer.
+
+Exception handling is very important for application reliability because it allows the application to handle unexpected situations gracefully, recover where possible, and prevent unexpected errors from terminating the application's execution.
+
 ### Features
 
 - **User Authentication**: Register, login, and manage user accounts.
