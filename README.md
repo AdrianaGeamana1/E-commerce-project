@@ -20,8 +20,17 @@ This is a basic e-commerce application built using Java. The project simulates t
 - **Maven**: Build and dependency management tool.
 - **HTML, CSS, Java Script, Ajax, Bootstrap**: front-end technologies used to create dynamic web pages.
 
-## Configure the Database
-Update the 'src/main/java/siit/config/DataBaseManager' file with your database credentials
+## Database Configuration
+The application uses PostgreSQL to store information related to users, products, shopping carts, and orders.
+
+To configure the database:
+1. Make sure PostgreSQL is installed and running.
+2. Create the required database.
+3. Update the database connection credentials in:
+src/main/java/siit/config/DataBaseManager
+4. Ensure the database schema is initialized before running the application.
+   *locate the database schema src/main/database
+   *The database contains sample data for demonstration purposes only
 
 ## Run the Application
 1. Clone the repository:
