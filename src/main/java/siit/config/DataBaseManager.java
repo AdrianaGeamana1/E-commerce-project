@@ -8,9 +8,9 @@ public class DataBaseManager {
 
     public static Connection getPostgreSqlDataSourceConnection() throws SQLException {
         //config ca sa va conectati la Postgre
-        String url = "jdbc:postgresql://localhost:5432/postgres";
-        String user = "postgres";
-        String password = "Geamana191990";
+        String url = "";
+        String user = "";
+        String password = "";
         return DriverManager.getConnection(url, user, password);
 
     }
