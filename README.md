@@ -28,20 +28,20 @@ Exception handling is very important for application reliability because it allo
 
 ### Technologies Used
 
-1. Java 17 - Core programming language
-2. Spring Boot - Application framework
-3. Java Servlets - HTTP request handling
-4. Servlet Filters - Request filtering and access control
-5. JDBC - Database connectivity and SQL operations
-6. PostgreSQL - Relational database
-7. JSP - Dynamic server-side web pages
-8. HTML5, CSS3 - Web page structure and styling
-9. JavaScript - Client-side functionality and validation
-10. AJAX - Asynchronous client-server communication
-11. Bootstrap - Responsive user interface
-12. Maven - Dependency and build management
-13. JUnit - Unit testing
-14. Mockito - Mocking dependencies during testing
+1. **Java 17**- Core programming language
+2. **Spring Boot** - Application framework
+3. **Java Servlets** - HTTP request handling
+4. **Servlet Filters** - Request filtering and access control
+5. **JDBC** - Database connectivity and SQL operations
+6. **PostgreSQL** - Relational database
+7. **JSP** - Dynamic server-side web pages
+8. **HTML5, CSS3** - Web page structure and styling
+9. **JavaScript** - Client-side functionality and validation
+10. **AJAX** - Asynchronous client-server communication
+11. **Bootstrap** - Responsive user interface
+12. **Maven** - Dependency and build management
+13. **JUnit** - Unit testing
+14. **Mockito** - Mocking dependencies during testing
 
 ### Database Configuration
 The application uses PostgreSQL to store information related to users, products, shopping carts, and orders.
