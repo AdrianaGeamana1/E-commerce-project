@@ -21,14 +21,20 @@ This is a basic e-commerce application built using Java. The project simulates t
 - **HTML, CSS, Java Script, Ajax, Bootstrap**: front-end technologies used to create dynamic web pages.
 
 ## Configure the Database
-
 Update the 'src/main/java/siit/config/DataBaseManager' file with your database credentials
 
 ## Run the Application
-1. Open the project in your preferred Java IDE.
-2. Locate the main Application class:
+1. Clone the repository:
+git clone https://github.com/AdrianaGeamana1/E-commerce-project.git
+2. Open the project in your preferred Java IDE.
+3. Configure the PostgreSQL database connection.
+4. Locate the main Application class:
    src/main/java/siit/Application.java
-3. Open Application.java and click **Run** to start the Spring Boot application.
-4. Once the application has started, open your browser and navigate to:
+5. Open Application.java and click **Run** to start the Spring Boot application.
+6. Once the application has started, open your browser and navigate to:
   http://localhost:8080/homepage
+
+## Project Purpose
+This project was developed as a personal initiative to gain practical experience in Java web application development and strengthen my understanding of backend development concepts.
+It provided hands-on experience with layered architecture, HTTP request handling, authentication and authorization, session management, relational databases, JDBC, input validation, exception handling, and unit testing.
 
