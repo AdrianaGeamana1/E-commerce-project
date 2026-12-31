@@ -29,7 +29,9 @@ To configure the database:
 3. Update the database connection credentials in:
 src/main/java/siit/config/DataBaseManager
 4. Ensure the database schema is initialized before running the application.
+
    *locate the database schema src/main/database
+   
    *The database contains sample data for demonstration purposes only
 
 ## Run the Application
