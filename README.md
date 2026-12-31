@@ -1,17 +1,18 @@
-# E-Commerce Java Project
+## E-Commerce Web Application
 
-## Overview
+### Overview
+This project is a full-stack e-commerce web application developed using Java 17 and Spring Boot. It simulates the core functionalities of an online store, allowing users to browse products, manage their shopping carts, and place orders.
+The application follows a layered architecture and uses Java Servlets, Servlet Filters, JDBC, and PostgreSQL to handle HTTP requests, manage user sessions, enforce access control, and interact with the database.
+It also includes an administrative panel that provides functionality for managing products, viewing customer information, and monitoring orders.
 
-This is a basic e-commerce application built using Java. The project simulates the functionality of an online store where users can browse products, add items to their cart, see stock. It includes features like user authentication, product management and admin role.
-
-## Features
+### Features
 
 - **User Authentication**: Register, login, and manage user accounts.
 - **Product Management**: Browse products by name, view product details.
 - **Shopping Cart**: Add and remove items from the cart, update quantities, update stock.
 - **Admin Panel**: Manage products, view orders, view customers list.
 
-## Technologies Used
+### Technologies Used
 
 - **Java**: Core programming language.
 - **Java Server Pages**: Server-side programming technology that have access to Java APIs including the JDBC API.
@@ -20,7 +21,7 @@ This is a basic e-commerce application built using Java. The project simulates t
 - **Maven**: Build and dependency management tool.
 - **HTML, CSS, Java Script, Ajax, Bootstrap**: front-end technologies used to create dynamic web pages.
 
-## Database Configuration
+### Database Configuration
 The application uses PostgreSQL to store information related to users, products, shopping carts, and orders.
 
 To configure the database:
@@ -34,7 +35,7 @@ src/main/java/siit/config/DataBaseManager
    
    *The database contains sample data for demonstration purposes only
 
-## Run the Application
+### Run the Application
 1. Clone the repository:
 git clone https://github.com/AdrianaGeamana1/E-commerce-project.git
 2. Open the project in your preferred Java IDE.
