@@ -6,7 +6,7 @@ This project is a full-stack e-commerce web application developed using Java 17 
 The application follows a layered architecture (dao, model, service, web etc) and uses Java Servlets ( doGet(), doPost(), doDelete()), Servlet Filters, JDBC, and PostgreSQL to handle HTTP requests, manage user sessions, enforce access control, and interact with the database.
 It also includes an administrative panel that provides functionality for managing products, viewing customer information, and monitoring orders.
 
-## Implementation Details
+### Implementation Details
 I used the `doPost()` method for login and registration because it sends the data in the request body rather than exposing it in the URL query string.
 
 I used AJAX to allow specific parts of a web page to be updated dynamically without having to reload the entire page.
