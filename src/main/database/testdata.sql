@@ -62,7 +62,7 @@ alter table customers add column username VARCHAR(30);
 alter table customers add column passwords VARCHAR(30);
 alter table products add column image varchar(30);
 alter table products add column stoc integer;
-insert into customers(name,phone,email,birthday,roles,username,passwords) values('Borod Adriana','0755352957','asclepios1990@yahoo.com','1990-06-07','admin','adri1990','geamana1');
+insert into customers(name,phone,email,birthday,roles,username,passwords) values('Nadia Adrin','09999999999','aryn0@yahoo.com','1990-06-07','admin','arin50','aryn0000');
 update products set image='images/roasted_beans.jpeg'where name='Roasted beans';
 update products set image='images/logintech_mouse.jpeg'where name='Logitech Mouse';
 update products set image='images/logintech_keyboard.jpeg'where name='Logitech Keyboard';
