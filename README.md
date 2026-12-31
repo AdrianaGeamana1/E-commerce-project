@@ -3,7 +3,7 @@
 ### Overview
 This project is a full-stack e-commerce web application developed using Java 17 and Spring Boot. It simulates the core functionalities of an online store, allowing users to browse products, manage their shopping carts, and place orders.
 
-The application follows a layered architecture (dao, model, service, web etc) and uses Java Servlets, Servlet Filters, JDBC, and PostgreSQL to handle HTTP requests, manage user sessions, enforce access control, and interact with the database.
+The application follows a layered architecture (dao, model, service, web etc) and uses Java Servlets ( doGet(), doPost(), doDelete()), Servlet Filters, JDBC, and PostgreSQL to handle HTTP requests, manage user sessions, enforce access control, and interact with the database.
 It also includes an administrative panel that provides functionality for managing products, viewing customer information, and monitoring orders.
 
 ### Features
